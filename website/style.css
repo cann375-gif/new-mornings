@@ -77,6 +77,11 @@ html[lang="en"] .verse { font-family: var(--serif-en); font-style: italic; }
 .doc p + p { margin-top: 8px; }
 
 a { color: var(--accent); }
+.cta {
+  display: inline-block; padding: 14px 30px; border-radius: 999px; text-decoration: none; font-size: 17px; font-weight: 500;
+  color: #fff; background: rgba(38, 53, 43, 0.78); border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.cta:hover { background: rgba(38, 53, 43, 0.88); }
 .mail { font-size: 18px; font-weight: 500; word-break: break-all; }
 
 footer {
