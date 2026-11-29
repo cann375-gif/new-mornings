@@ -12,7 +12,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="新晨" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- black-translucent lets the page draw under the status bar when opened from the Home Screen; screens keep their text clear of it with SafeAreaView -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>新晨 · New Mornings</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -31,6 +32,11 @@
         display: flex;
         height: 100%;
         flex: 1;
+      }
+      /* Opened from the Home Screen: iOS makes 100% too short by the status bar's height, leaving a strip at the bottom.
+         Not used in a normal browser tab, where 100vh would slide the bottom buttons under Safari's toolbar. */
+      @media (display-mode: standalone) {
+        html, body, #root { height: 100vh; }
       }
     </style>
   <meta name="theme-color" content="#F4F1EA">
